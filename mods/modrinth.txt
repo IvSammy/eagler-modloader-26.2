@@ -6,5 +6,4 @@ crosshair-addons-public
 cull-leaves
 dynamic-fps
 marlow-crystal-optimizer
-memoryleakfix
 modmenu
